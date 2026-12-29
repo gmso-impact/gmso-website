@@ -6,7 +6,8 @@ on:
       - main  # Set a branch name to trigger deployment
   workflow_dispatch:
   schedule:
-    - cron: '57 10 * * *'
+    - cron: '57 5 * * *'
+    timezone: 'America/Denver'
 jobs:
   build:
 
